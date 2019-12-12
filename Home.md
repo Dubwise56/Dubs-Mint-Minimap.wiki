@@ -4,6 +4,8 @@ This mod adds a minimap window which displays various game objects and terrain
 
 ![](https://i.imgur.com/STeSWr0.png)
 
+![](https://i.imgur.com/03fqHf7.png)
+
 If you have enjoyed the content i have added to the game over the years please consider showing support
 
 [![paypal.me/dubwise56](https://i.imgur.com/v2Jk4qf.png)](paypal.me/dubwise56)
