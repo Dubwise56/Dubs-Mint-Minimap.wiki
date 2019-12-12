@@ -2,7 +2,7 @@ Welcome to the Dubs-Mint-Minimap wiki!
 
 This mod adds a minimap window which displays various game objects and terrain
 
-![](https://i.imgur.com/STeSWr0.png)
+![](https://i.imgur.com/fc502Ne.png)
 
 ![](https://i.imgur.com/03fqHf7.png)
 
