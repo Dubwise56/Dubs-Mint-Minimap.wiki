@@ -4,6 +4,7 @@ This mod adds a minimap window which displays various game objects and terrain
 
 ![](https://i.imgur.com/fc502Ne.png)
 
+The find tool will highlight all things on the map that are of the same def as your selection
 ![](https://i.imgur.com/03fqHf7.png)
 
 If you have enjoyed the content i have added to the game over the years please consider showing support
